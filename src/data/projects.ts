@@ -145,7 +145,10 @@ export const projects: Project[] = [
       pt: "Site institucional com blog para empresa de transportes.",
       en: "Business website with a blog for a logistics company.",
     },
-    url: "https://www.jpclogtransportes.com/",
+    // Parceria encerrada em 2026 junto com as atividades da empresa; o
+    // dominio saiu do ar. O link aponta para a pagina de caso no site da
+    // PiraWebSites — sem isso o visitante cairia numa pagina de erro.
+    url: "https://pirawebsites.com.br/portfolio/jpc-log-transportes",
     image: "/projects/jpclog.webp",
     logo: "/projects/logos/jpclog.webp",
     stack: ["Next.js", "Tailwind"],
