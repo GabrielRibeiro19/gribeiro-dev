@@ -41,17 +41,36 @@ export async function Projects({ featured, grid }: ProjectsProps) {
         </p>
       </Reveal>
       <div className="grid gap-5 sm:grid-cols-2">
-        {featured.map((project, index) => (
+        {featured.map((project, index) => {
+          // The first featured project is the flagship: wide card with its screenshot.
+          const flagship = index === 0 && Boolean(project.image);
+          return (
           <Reveal
             key={project.id}
             delay={Math.min(index * 0.07, 0.3)}
-            className="h-full"
+            className={flagship ? "h-full sm:col-span-2" : "h-full"}
           >
             <SpotlightCard>
               <Link
                 href={`/case/${project.caseStudySlug}`}
-                className="group flex h-full flex-col rounded-2xl border border-border/70 bg-card/60 p-6 transition-all duration-300 hover:-translate-y-1 hover:border-primary/40 hover:bg-card"
+                className={
+                  flagship
+                    ? "group flex h-full flex-col overflow-hidden rounded-2xl border border-primary/30 bg-card/60 transition-all duration-300 hover:-translate-y-1 hover:border-primary/50 hover:bg-card lg:flex-row"
+                    : "group flex h-full flex-col rounded-2xl border border-border/70 bg-card/60 p-6 transition-all duration-300 hover:-translate-y-1 hover:border-primary/40 hover:bg-card"
+                }
               >
+              {flagship && project.image && (
+                <div className="relative aspect-16/10 overflow-hidden border-b border-border/60 lg:w-[55%] lg:shrink-0 lg:border-r lg:border-b-0">
+                  <Image
+                    src={project.image}
+                    alt={project.name}
+                    fill
+                    sizes="(min-width: 1024px) 620px, (min-width: 640px) 90vw, 100vw"
+                    className="object-cover object-top transition-transform duration-500 group-hover:scale-[1.02]"
+                  />
+                </div>
+              )}
+              <div className={flagship ? "flex flex-1 flex-col p-6 lg:p-8" : "contents"}>
               <div className="mb-4 flex items-center justify-between">
                 <Badge variant="secondary" className="font-mono text-xs">
                   {t(KIND_KEY[project.kind])}
@@ -78,10 +97,12 @@ export async function Projects({ featured, grid }: ProjectsProps) {
                   {t("viewCase")}
                   <ArrowRightIcon className="size-4 transition-transform duration-300 group-hover:translate-x-1" />
                 </p>
+              </div>
               </Link>
             </SpotlightCard>
           </Reveal>
-        ))}
+          );
+        })}
       </div>
 
       <Reveal>

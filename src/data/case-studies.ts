@@ -5,8 +5,8 @@ export const caseStudies: CaseStudy[] = [
     slug: "zig-eventos-ao-vivo",
     projectId: "zig",
     title: {
-      pt: "Tecnologia para eventos ao vivo em alta escala",
-      en: "Technology for large-scale live events",
+      pt: "Pagamentos, CNPJ alfanumérico e ferramentas internas para eventos ao vivo",
+      en: "Payments, alphanumeric CNPJ and internal tools for live events",
     },
     subtitle: {
       pt: "Zig · via Cubos Tecnologia",
@@ -22,59 +22,52 @@ export const caseStudies: CaseStudy[] = [
     },
     problem: {
       pt: [
-        "A Zig é referência em tecnologia para o mercado de entretenimento ao vivo no Brasil: suas soluções suportam grandes eventos, arenas e operações com milhares de pessoas simultâneas. Nesse contexto, cada funcionalidade precisa nascer pronta para alto volume, picos de tráfego e operação em tempo real — não há janela para errar durante um show.",
-        "Alocado pela Cubos Tecnologia, participo da criação e evolução das soluções digitais que sustentam essas operações no dia a dia.",
+        "A Zig é referência em tecnologia para o entretenimento ao vivo no Brasil: suas soluções rodam em grandes eventos, arenas e operações com milhares de pessoas ao mesmo tempo. Uma mudança no pagamento ou no fechamento de um evento não pode parar a operação no meio de um show.",
+        "Alocado pela Cubos Tecnologia, trabalho no backend e no frontend das soluções que sustentam essas operações, do dinheiro que entra ao planejamento do evento seguinte.",
       ],
       en: [
-        "Zig is a leading technology company for the live entertainment market in Brazil: its solutions support large events, arenas and operations with thousands of simultaneous users. In this context, every feature must be born ready for high volume, traffic spikes and real-time operation — there is no room for failure during a show.",
-        "Allocated through Cubos Tecnologia, I take part in creating and evolving the digital solutions that sustain these operations every day.",
+        "Zig is a leading technology company for live entertainment in Brazil: its products run at large events, arenas and operations with thousands of people at once. A change to payments or to an event's closing cannot stop the operation in the middle of a show.",
+        "Allocated through Cubos Tecnologia, I work on the backend and frontend of the products behind these operations, from the money coming in to planning the next event.",
       ],
     },
     solution: {
       pt: [
-        "Passei pela tribo de Payments — o coração dos pagamentos e do cashless da operação — e hoje atuo na tribo de Produtos Internos, que constrói as ferramentas usadas pelos times da empresa no dia a dia.",
-        "Entre as entregas de maior impacto está a migração de todo o backend do produto para aceitação do novo CNPJ alfanumérico da Receita Federal: uma mudança transversal, que exigiu mapear e atualizar validações, modelos de dados e integrações em praticamente todos os serviços da plataforma — sem interromper operações ao vivo.",
-        "No frontend, desenvolvo novas funcionalidades e interfaces com React e TypeScript, seguindo padrões de design system e protótipos do Figma; no backend, APIs, integrações e serviços com Node.js.",
-        "O trabalho acontece em colaboração direta com os times de produto, design e backend, com boas práticas de versionamento, code review e qualidade de código — e monitoramento contínuo com Datadog e Grafana para garantir a saúde da plataforma em produção.",
+        "Comecei na tribo de Payments, no extrato financeiro e na carteira dos estabelecimentos: filtros, saldo com entradas e saídas, visão por competência e por caixa, lançamentos futuros e o fluxo de saques e antecipações. Também trabalhei em integrações com adquirentes e com o Pix (conferência da chave antes de pagar, limites e divisão de saques grandes) e na conciliação de transações pendentes, com rotina agendada, aprovação por permissão e estorno.",
+        "Fiz a adaptação ao CNPJ alfanumérico da Receita Federal: um value object com o novo cálculo do dígito verificador (cada caractere vale o código ASCII menos 48), quatro validadores antigos unificados num só, colunas e queries ajustadas e uma feature flag ligada área por área em cerca de 12 partes do produto, como fiscal, saques, adquirência, antecipação, relatórios e login do PDV. No frontend, máscaras e schemas Zod com a mesma validação.",
+        "Hoje, na tribo de Produtos Internos, construo a ferramenta que a empresa usa para planejar a operação de cada evento: criação da ordem de serviço em etapas, envio de materiais para a logística por uma rotina idempotente, publicação de vagas numa plataforma de staffing e o avanço automático de etapas, entregue em quatro merge requests encadeados atrás de feature flag. Migrei também a integração com o CRM: a ordem de serviço nasce por webhook, com trava por transação para pedidos simultâneos e reenvio que não duplica.",
+        "Parte do trabalho é investigar bugs de produção com consultas só de leitura e corrigir com teste: data e fuso horário, cobrança errada no fechamento, condição de corrida em permissões. Reviso merge requests dos colegas no GitLab e acompanho a saúde da plataforma no Grafana, no Loki e no Datadog. No dia a dia uso o Claude Code com uma worktree por tarefa, MCPs de GitLab, ClickUp e Slack e entrega guiada por spec.",
       ],
       en: [
-        "I started in the Payments tribe — the heart of the operation's payments and cashless systems — and today I work in the Internal Products tribe, which builds the tools the company's teams use every day.",
-        "Among the highest-impact deliveries is the migration of the product's entire backend to accept Brazil's new alphanumeric CNPJ (company tax ID): a cross-cutting change that required mapping and updating validations, data models and integrations across virtually every service of the platform — without interrupting live operations.",
-        "On the frontend, I build new features and interfaces with React and TypeScript, following design system standards and Figma prototypes; on the backend, APIs, integrations and services with Node.js.",
-        "The work happens in direct collaboration with product, design and backend teams, with solid versioning, code review and code quality practices — plus continuous monitoring with Datadog and Grafana to keep the platform healthy in production.",
+        "I started in the Payments tribe, on the merchants' financial statement and wallet: filters, balance with inflows and outflows, accrual and cash views, scheduled entries and the withdrawal and prepayment flows. I also worked on integrations with acquirers and with Pix (checking the key before paying, limits and splitting large withdrawals) and on reconciling pending transactions, with a scheduled job, permission-based approval and reversals.",
+        "I adapted the product to Brazil's new alphanumeric CNPJ (company tax ID): a value object with the new check-digit calculation (each character is worth its ASCII code minus 48), four legacy validators merged into one, columns and queries adjusted, and a feature flag turned on area by area across about 12 parts of the product, such as tax, withdrawals, acquiring, prepayments, reports and POS login. On the frontend, masks and Zod schemas with the same validation.",
+        "Today, in the Internal Products tribe, I build the tool the company uses to plan each event's operation: a step-by-step service order wizard, a job that sends materials to logistics idempotently, posting jobs to a staffing platform and automatic stage progression, shipped in four chained merge requests behind a feature flag. I also migrated the CRM integration: the service order is created by webhook, with a transaction lock for concurrent requests and retries that never duplicate.",
+        "Part of the work is investigating production bugs with read-only queries and fixing them with tests: dates and time zones, wrong charges at closing, a race condition in permissions. I review teammates' merge requests on GitLab and watch the platform's health in Grafana, Loki and Datadog. Day to day I use Claude Code with one worktree per task, GitLab, ClickUp and Slack MCPs and spec-driven delivery.",
       ],
     },
     stack: [
       {
-        label: { pt: "Frontend", en: "Frontend" },
-        items: ["React", "TypeScript", "Design System", "Figma"],
-      },
-      {
         label: { pt: "Backend", en: "Backend" },
-        items: ["Node.js", "REST APIs", "Integrações"],
+        items: ["Node.js", "TypeScript", "Express", "Knex", "PostgreSQL", "Redis + BullMQ", "Jest"],
       },
       {
-        label: { pt: "Observabilidade", en: "Observability" },
-        items: ["Datadog", "Grafana"],
+        label: { pt: "Frontend", en: "Frontend" },
+        items: ["React 19", "Vite", "TanStack Query", "Tailwind", "MobX", "Zod"],
       },
       {
-        label: { pt: "Práticas", en: "Practices" },
-        items: ["Code review", "CI/CD", "Git"],
+        label: { pt: "Cloud & observabilidade", en: "Cloud & observability" },
+        items: ["AWS (RDS, S3)", "OpenTelemetry", "Grafana", "Loki", "Datadog"],
+      },
+      {
+        label: { pt: "Fluxo de trabalho", en: "Workflow" },
+        items: ["GitLab", "Code review", "Feature flags", "ClickUp", "Claude Code"],
       },
     ],
     results: [
       {
         value: { pt: "CNPJ alfanumérico", en: "Alphanumeric CNPJ" },
         label: {
-          pt: "migração de todo o backend do produto",
-          en: "migration of the product's entire backend",
-        },
-      },
-      {
-        value: { pt: "Alto volume", en: "High volume" },
-        label: {
-          pt: "grandes eventos e arenas por todo o Brasil",
-          en: "large events and arenas across Brazil",
+          pt: "em cerca de 12 áreas do produto, com feature flag",
+          en: "across about 12 product areas, behind a feature flag",
         },
       },
       {
@@ -82,6 +75,13 @@ export const caseStudies: CaseStudy[] = [
         label: {
           pt: "Payments e Produtos Internos",
           en: "Payments and Internal Products",
+        },
+      },
+      {
+        value: { pt: "Ponta a ponta", en: "End to end" },
+        label: {
+          pt: "do banco de dados à tela, com testes",
+          en: "from the database to the screen, with tests",
         },
       },
     ],
@@ -93,11 +93,11 @@ export const caseStudies: CaseStudy[] = [
     slug: "pira-turismo",
     projectId: "piraturismo",
     title: {
-      pt: "Do site de agência a uma plataforma SaaS de turismo",
-      en: "From an agency website to a SaaS tourism platform",
+      pt: "Do site de uma agência a um SaaS de turismo com IA e WhatsApp",
+      en: "From one agency's website to a tourism SaaS with AI and WhatsApp",
     },
     subtitle: {
-      pt: "Pira Turismo · projeto próprio",
+      pt: "Pira Turismo · produto próprio",
       en: "Pira Turismo · own product",
     },
     role: {
@@ -110,79 +110,194 @@ export const caseStudies: CaseStudy[] = [
     },
     problem: {
       pt: [
-        "Agências de turismo regionais ainda vendem pacotes por WhatsApp e planilhas: sem catálogo online, sem gestão de reservas e sem presença digital profissional. Para o viajante, comparar roteiros e reservar com segurança é difícil; para a agência, cada venda é um processo manual.",
-        "O que começou como um site para uma agência de Piracicaba evoluiu para uma plataforma de marketplace que conecta agências de turismo (B2B) a clientes finais (B2C).",
+        "Agências de excursão do interior vendem pelo WhatsApp: o pacote sai num flyer, a lista de passageiros fica num caderno e cada parcela é cobrada de cabeça. O viajante não tem onde comparar as saídas da cidade dele, e a agência pequena não tem site nem tempo para manter um.",
+        "O que começou como o site de uma agência de Piracicaba virou um marketplace com painel de gestão: a agência cadastra a viagem, o Pira Turismo divulga e acompanha a operação até o embarque. Hoje 12 agências aprovadas publicam por ele, com 161 viagens publicadas e anúncios em 16 grupos de WhatsApp, um por cidade de embarque.",
       ],
       en: [
-        "Regional travel agencies still sell packages through WhatsApp and spreadsheets: no online catalog, no booking management, no professional digital presence. For travelers, comparing itineraries and booking safely is hard; for agencies, every sale is a manual process.",
-        "What started as a website for an agency in Piracicaba evolved into a marketplace platform connecting travel agencies (B2B) to end customers (B2C).",
+        "Small-town group-trip agencies sell over WhatsApp: the package goes out as a flyer, the passenger list lives in a notebook and every installment is chased from memory. Travelers have nowhere to compare departures from their own city, and a small agency has neither a website nor the time to keep one.",
+        "What started as the website of one agency in Piracicaba became a marketplace with a management panel: the agency lists the trip, Pira Turismo promotes it and follows the operation until boarding. Today 12 approved agencies publish through it, with 161 trips published and announcements in 16 WhatsApp groups, one per departure city.",
       ],
     },
     solution: {
       pt: [
-        "A plataforma é um monorepo com NestJS no backend (cerca de 40 módulos: reservas, assinaturas, campanhas, blog, push, auditoria) e dois frontends Next.js 15 — o site B2C e o painel admin B2B — com Prisma sobre PostgreSQL, React Query e componentes compartilhados. Turborepo, lint, type-check e hooks de pre-commit/pre-push mantêm o fluxo disciplinado.",
-        "Autenticação JWT com refresh tokens e uma cadeia de guards cobre papéis, multi-tenancy por agência e liberação de recursos por plano de assinatura. Dez rotinas agendadas (lembretes, campanhas, cobrança) rodam com trilha de auditoria própria.",
-        "Observabilidade de produção completa e self-hosted: logs estruturados com Pino — com redação automática de segredos e correlação por request-id — fluem via Promtail para o Loki e alimentam dashboards do Grafana provisionados como código: logs por nível, erros recentes, respostas 4xx/5xx e volume por serviço, com retenção de 30 dias.",
-        "A infra roda em VPS com Docker Compose e proxy Caddy (HTTPS automático, security headers, bloqueio de scanners). O deploy via GitHub Actions só conclui depois que o health-check da API responde — e healthchecks em todos os serviços detectam e reiniciam qualquer coisa que cair.",
+        "É um monorepo com dois Next.js (o site dos viajantes e o painel das agências) e uma API NestJS com Prisma e PostgreSQL: 97 módulos, 638 rotas, 113 tabelas e 4.792 testes automatizados. Cada agência só enxerga o que é dela, cada pessoa da equipe só as áreas do seu perfil de acesso, e os recursos pagos seguem o plano, com exceções que o super admin libera por agência e com prazo.",
+        "A IA entra onde a agência perde tempo. Ela cola o anúncio do WhatsApp ou manda o flyer, e a viagem sai preenchida. A arte da viagem é desenhada pela IA e conferida por um segundo modelo, que lê a imagem e compara os textos. Roteiro, ideias de pacote e posts do blog partem de uma pesquisa no Google com fonte. São 24 tarefas de IA, cada uma com um modelo principal e um de reserva, escolhidos numa tela do super admin e roteados por um gateway LiteLLM. O que o modelo costuma errar fica no código: data, ano e feriado são calculados, e promoção ou número de vagas só entram com o trecho do anúncio que prova.",
+        "O WhatsApp é o canal principal. Viagem nova vira anúncio nos grupos das cidades de embarque, com fila, reserva antes do envio e nova tentativa com espera crescente. São dois provedores (Evolution API para enviar, Whapi para administrar os grupos) e um monitor que me avisa quando um deles cai. A equipe da agência conversa com um assistente no WhatsApp que consulta inscritos e parcelas e cria rascunho de viagem por texto, flyer ou áudio; qualquer alteração só acontece depois de um \"sim\" conferido na mensagem original.",
+        "Cada agência ganha um site próprio, no subdomínio ou no domínio dela, registrado pela API da Vercel com prova de posse por registro TXT. Por trás da venda há parcelas com Pix copia e cola no padrão do Banco Central (BR Code com CRC16), recibo e contrato em PDF, mapa de assentos por ônibus, lista de espera com vaga reservada por 24 horas e suporte em tempo real por SSE.",
+        "A produção roda numa VM com Docker Compose e Caddy, e o deploy pelo GitHub Actions só termina quando o health check responde. Os logs saem do Pino para o Loki e o Grafana, e um vigia me avisa por e-mail e WhatsApp quando uma das 31 rotinas agendadas falha ou atrasa.",
       ],
       en: [
-        "The platform is a monorepo with NestJS on the backend (around 40 modules: bookings, subscriptions, campaigns, blog, push, audit) and two Next.js 15 frontends — the B2C site and the B2B admin panel — with Prisma over PostgreSQL, React Query and shared components. Turborepo, lint, type-check and pre-commit/pre-push hooks keep the workflow disciplined.",
-        "JWT authentication with refresh tokens and a guard chain covers roles, per-agency multi-tenancy and feature gating by subscription plan. Ten scheduled jobs (reminders, campaigns, billing) run with their own audit trail.",
-        "Full self-hosted production observability: structured Pino logs — with automatic secret redaction and request-id correlation — flow through Promtail into Loki and feed Grafana dashboards provisioned as code: logs by level, recent errors, 4xx/5xx responses and volume per service, with 30-day retention.",
-        "The infrastructure runs on a VPS with Docker Compose and a Caddy proxy (automatic HTTPS, security headers, scanner blocking). The GitHub Actions deploy only completes after the API health check responds — and healthchecks on every service detect and restart anything that goes down.",
+        "It is a monorepo with two Next.js apps (the travelers' site and the agencies' panel) and a NestJS API with Prisma and PostgreSQL: 97 modules, 638 routes, 113 tables and 4,792 automated tests. Each agency sees only its own data, each team member only the areas of their access profile, and paid features follow the plan, with per-agency exceptions the super admin can grant for a set period.",
+        "AI goes where agencies lose time. They paste the WhatsApp ad or upload the flyer, and the trip comes out filled in. The trip artwork is drawn by AI and checked by a second model that reads the image and compares the text. Itineraries, package ideas and blog posts start from a Google search with sources. There are 24 AI tasks, each with a primary and a fallback model, picked on a super admin screen and routed through a LiteLLM gateway. What models usually get wrong lives in code: dates, years and holidays are calculated, and promotions or seat counts only go in with the quote from the ad that proves them.",
+        "WhatsApp is the main channel. A new trip becomes an announcement in the groups of its departure cities, with a queue, a reservation before each send and retries with growing backoff. There are two providers (Evolution API to send, Whapi to manage the groups) and a monitor that alerts me when either goes down. The agency team chats with a WhatsApp assistant that looks up passengers and installments and drafts trips from text, a flyer or a voice note; any change only happens after a \"yes\" checked against the original message.",
+        "Each agency gets a website of its own, on a subdomain or its own domain, registered through the Vercel API with ownership proven by a TXT record. Behind the sale there are installments with Pix codes following the Central Bank standard (BR Code with CRC16), receipts and contracts in PDF, seat maps per bus, a waitlist that holds a seat for 24 hours and real-time support over SSE.",
+        "Production runs on a VM with Docker Compose and Caddy, and the GitHub Actions deploy only finishes once the health check responds. Logs flow from Pino to Loki and Grafana, and a watchdog alerts me by email and WhatsApp when one of the 31 scheduled jobs fails or runs late.",
       ],
     },
     stack: [
       {
         label: { pt: "Frontend", en: "Frontend" },
-        items: ["Next.js 15 (web + admin)", "React Query", "Zustand", "Zod"],
+        items: ["Next.js 15", "React 19", "TypeScript", "Tailwind v4", "shadcn/ui", "React Query"],
       },
       {
         label: { pt: "Backend", en: "Backend" },
-        items: ["NestJS 11", "Prisma", "PostgreSQL", "JWT + guards", "Cron jobs"],
+        items: ["NestJS", "Prisma", "PostgreSQL", "Jest", "pdfkit", "sharp"],
       },
       {
-        label: { pt: "Observabilidade", en: "Observability" },
-        items: ["Grafana", "Loki", "Promtail", "Pino", "Healthchecks"],
+        label: { pt: "IA", en: "AI" },
+        items: ["Gemini", "Claude", "LiteLLM", "Google Search grounding"],
       },
       {
-        label: { pt: "Infra & CI/CD", en: "Infra & CI/CD" },
-        items: ["Docker Compose", "Caddy", "GitHub Actions", "VPS", "Turborepo"],
+        label: { pt: "Integrações", en: "Integrations" },
+        items: ["Evolution API", "Whapi.Cloud", "Vercel API", "Resend", "Firebase Storage", "Web Push"],
+      },
+      {
+        label: { pt: "Infra & observabilidade", en: "Infra & observability" },
+        items: ["Docker Compose", "Caddy", "GitHub Actions", "Grafana", "Loki", "Turborepo"],
       },
     ],
     results: [
       {
-        value: { pt: "No ar", en: "Live" },
+        value: { pt: "161 viagens", en: "161 trips" },
         label: {
-          pt: "em produção em piraturismo.com.br",
-          en: "in production at piraturismo.com.br",
+          pt: "publicadas por 12 agências aprovadas",
+          en: "published by 12 approved agencies",
         },
       },
       {
-        value: { pt: "B2B + B2C", en: "B2B + B2C" },
+        value: { pt: "4.792 testes", en: "4,792 tests" },
         label: {
-          pt: "agências e viajantes na mesma plataforma",
-          en: "agencies and travelers on the same platform",
+          pt: "automatizados na API",
+          en: "automated in the API",
         },
       },
       {
-        value: { pt: "100% observável", en: "100% observable" },
+        value: { pt: "24 tarefas de IA", en: "24 AI tasks" },
         label: {
-          pt: "Grafana, Loki e healthchecks em produção",
-          en: "Grafana, Loki and healthchecks in production",
+          pt: "cada uma com um modelo de reserva",
+          en: "each with a fallback model",
         },
       },
     ],
     images: [
       {
-        src: "/projects/piraturismo.webp",
+        src: "/projects/piraturismo-painel.webp",
         alt: {
-          pt: "Página inicial da plataforma Pira Turismo",
-          en: "Pira Turismo platform home page",
+          pt: "Painel da agência no Pira Turismo, com viagens, inscritos, leads e receita (agência de demonstração)",
+          en: "Agency dashboard in Pira Turismo, with trips, passengers, leads and revenue (demo agency)",
+        },
+      },
+      {
+        src: "/projects/piraturismo-importar-ia.webp",
+        alt: {
+          pt: "Edição de viagem com o Importar com IA, que preenche a viagem a partir do anúncio ou do flyer",
+          en: "Trip editor with Import with AI, which fills in the trip from the ad or the flyer",
+        },
+      },
+      {
+        src: "/projects/piraturismo-site-agencia.webp",
+        alt: {
+          pt: "Site próprio de uma agência, gerado pelo Pira Turismo (agência de demonstração)",
+          en: "An agency's own website, generated by Pira Turismo (demo agency)",
         },
       },
     ],
     links: { live: "https://piraturismo.com.br" },
+  },
+  {
+    slug: "promoachei",
+    projectId: "promoachei",
+    title: {
+      pt: "Um robô que garimpa ofertas e posta no WhatsApp sozinho",
+      en: "A bot that finds deals and posts them to WhatsApp on its own",
+    },
+    subtitle: {
+      pt: "PromoAchei · produto próprio",
+      en: "PromoAchei · own product",
+    },
+    role: {
+      pt: "Idealizador e desenvolvedor fullstack",
+      en: "Creator and fullstack developer",
+    },
+    period: {
+      pt: "jul 2026 — atual",
+      en: "Jul 2026 — present",
+    },
+    problem: {
+      pt: [
+        "Grupo de ofertas no WhatsApp dá trabalho o dia inteiro: achar a promoção, gerar o link de afiliado, escrever a mensagem, postar e não repetir o mesmo produto. Feito à mão, o grupo para quando a pessoa para.",
+        "Quis transformar esse trabalho num sistema que roda sozinho, com um painel para revisar o que entra e um site público com as ofertas.",
+      ],
+      en: [
+        "A WhatsApp deals group is a full-day job: find the promotion, generate the affiliate link, write the message, post it and avoid repeating the same product. Done by hand, the group stops when the person stops.",
+        "I wanted to turn that work into a system that runs on its own, with a panel to review what comes in and a public site listing the deals.",
+      ],
+    },
+    solution: {
+      pt: [
+        "A API em NestJS, com Prisma e PostgreSQL, busca ofertas por conectores: a Shopee pela API de afiliados, o Mercado Livre pela API oficial de catálogo e a Amazon. Um radar também lê grupos de ofertas e transforma cada mensagem com um produto numa descoberta, sem duplicar o mesmo item.",
+        "Na aprovação, a IA escreve a mensagem. No piloto automático, ela escolhe o que postar entre candidatos já pontuados por desconto, avaliação e vendas. Antes disso, o código tira os produtos parecidos demais (similaridade de Jaccard entre os títulos): numa busca por \"smart tv\", o piloto chegou a trazer cinco controles remotos.",
+        "A postagem é uma fila. Um cron confere a cada 10 segundos a janela de horário, no fuso de São Paulo com o servidor em UTC, e o intervalo mínimo entre posts, com trava contra execução duplicada. Cada oferta vai para os grupos e canais das categorias dela pela Evolution API, e o link curto do site conta os cliques separando os de robôs.",
+        "O painel em Next.js 16 mostra descobertas, fila, histórico e configurações, e o site público lista as ofertas ativas. A API roda na mesma VM do Pira Turismo, com deploy pelo GitHub Actions, e o front fica na Vercel.",
+      ],
+      en: [
+        "The NestJS API, with Prisma and PostgreSQL, fetches deals through connectors: Shopee through its affiliate API, Mercado Livre through the official catalog API, and Amazon. A radar also reads deal groups and turns each single-product message into a discovery, without duplicating items.",
+        "On approval, AI writes the message. On autopilot, it picks what to post among candidates already scored by discount, rating and sales. Before that, code removes products that are too similar (Jaccard similarity between titles): searching for \"smart tv\", the autopilot once brought back five remote controls.",
+        "Posting is a queue. A cron checks every 10 seconds the posting window, in São Paulo time while the server runs on UTC, and the minimum gap between posts, with a lock against overlapping runs. Each deal goes to the groups and channels of its categories through the Evolution API, and the site's short link counts clicks, separating bot traffic.",
+        "The Next.js 16 panel shows discoveries, the queue, history and settings, and the public site lists active deals. The API runs on the same VM as Pira Turismo, deployed through GitHub Actions, and the frontend lives on Vercel.",
+      ],
+    },
+    stack: [
+      {
+        label: { pt: "Backend", en: "Backend" },
+        items: ["NestJS 11", "Prisma", "PostgreSQL", "Cron jobs"],
+      },
+      {
+        label: { pt: "Frontend", en: "Frontend" },
+        items: ["Next.js 16", "React 19", "Tailwind", "shadcn/ui"],
+      },
+      {
+        label: { pt: "Integrações", en: "Integrations" },
+        items: ["Evolution API", "Shopee Afiliados", "Mercado Livre API", "LiteLLM"],
+      },
+      {
+        label: { pt: "Infra", en: "Infra" },
+        items: ["Docker", "GitHub Actions", "Vercel"],
+      },
+    ],
+    results: [
+      {
+        value: { pt: "3 lojas", en: "3 stores" },
+        label: {
+          pt: "Shopee, Mercado Livre e Amazon conectadas",
+          en: "Shopee, Mercado Livre and Amazon connected",
+        },
+      },
+      {
+        value: { pt: "10 segundos", en: "10 seconds" },
+        label: {
+          pt: "entre cada conferência da fila de postagem",
+          en: "between each check of the posting queue",
+        },
+      },
+      {
+        value: { pt: "No ar", en: "Live" },
+        label: {
+          pt: "em promoachei.com.br",
+          en: "at promoachei.com.br",
+        },
+      },
+    ],
+    images: [
+      {
+        src: "/projects/promoachei.webp",
+        alt: {
+          pt: "Página inicial do PromoAchei, com as ofertas ao vivo e as lojas",
+          en: "PromoAchei home page, with live deals and stores",
+        },
+      },
+    ],
+    links: { live: "https://promoachei.com.br" },
   },
   {
     slug: "pirawebsites",

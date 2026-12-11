@@ -21,13 +21,14 @@ export const skillGroups: SkillGroup[] = [
     skills: [
       { name: "Node.js", level: "core" },
       { name: "REST APIs", level: "core" },
-      { name: "NestJS", level: "working" },
+      { name: "NestJS", level: "core" },
       { name: "Prisma", level: "core" },
       { name: "TypeORM", level: "working" },
       { name: "SQL", level: "core" },
       { name: "PostgreSQL", level: "core" },
       { name: "MySQL", level: "working" },
       { name: "MariaDB", level: "working" },
+      { name: "Redis / BullMQ", level: "working" },
     ],
   },
   {
@@ -38,6 +39,8 @@ export const skillGroups: SkillGroup[] = [
       { name: "AWS", level: "working" },
       { name: "CI/CD", level: "working" },
       { name: "Vercel", level: "core" },
+      { name: "GitHub Actions", level: "working" },
+      { name: "Caddy", level: "working" },
     ],
   },
   {
@@ -49,6 +52,7 @@ export const skillGroups: SkillGroup[] = [
       { name: "Loki", level: "working" },
       { name: "Sentry", level: "working" },
       { name: "Pino", level: "working" },
+      { name: "OpenTelemetry", level: "working" },
     ],
   },
   {
@@ -58,6 +62,21 @@ export const skillGroups: SkillGroup[] = [
       { name: "Claude Code", level: "core" },
       { name: "Cursor", level: "working" },
       { name: "Gemini API", level: "working" },
+      { name: "Claude API", level: "working" },
+      { name: "LiteLLM", level: "working" },
+      { name: "MCP", level: "working" },
+    ],
+  },
+  {
+    id: "integrations",
+    label: { pt: "Integrações", en: "Integrations" },
+    skills: [
+      { name: "WhatsApp (Evolution API)", level: "core" },
+      { name: "Webhooks", level: "core" },
+      { name: "Pix (BR Code)", level: "working" },
+      { name: "Firebase Storage", level: "working" },
+      { name: "Resend", level: "working" },
+      { name: "SSE", level: "working" },
     ],
   },
   {
@@ -66,6 +85,7 @@ export const skillGroups: SkillGroup[] = [
     skills: [
       { name: "Testes automatizados", level: "working" },
       { name: "Git / GitHub", level: "core" },
+      { name: "GitLab", level: "working" },
       { name: "Figma", level: "working" },
       { name: "Insomnia / Postman", level: "working" },
       { name: "WordPress", level: "working" },
