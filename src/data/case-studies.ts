@@ -105,8 +105,8 @@ export const caseStudies: CaseStudy[] = [
       en: "Creator and fullstack developer",
     },
     period: {
-      pt: "2023 — atual",
-      en: "2023 — present",
+      pt: "2026 — atual",
+      en: "2026 — present",
     },
     problem: {
       pt: [
@@ -120,14 +120,14 @@ export const caseStudies: CaseStudy[] = [
     },
     solution: {
       pt: [
-        "É um monorepo com dois Next.js (o site dos viajantes e o painel das agências) e uma API NestJS com Prisma e PostgreSQL: 97 módulos, 638 rotas, 113 tabelas e 4.792 testes automatizados. Cada agência só enxerga o que é dela, cada pessoa da equipe só as áreas do seu perfil de acesso, e os recursos pagos seguem o plano, com exceções que o super admin libera por agência e com prazo.",
+        "São dois Next.js num monorepo Turborepo (o site dos viajantes e o painel das agências) e uma API NestJS com Prisma e PostgreSQL: 97 módulos, 642 rotas, 114 tabelas e 4.792 testes automatizados. Cada agência só enxerga o que é dela, cada pessoa da equipe só as áreas do seu perfil de acesso, e os recursos pagos seguem o plano, com exceções que o super admin libera por agência e com prazo.",
         "A IA entra onde a agência perde tempo. Ela cola o anúncio do WhatsApp ou manda o flyer, e a viagem sai preenchida. A arte da viagem é desenhada pela IA e conferida por um segundo modelo, que lê a imagem e compara os textos. Roteiro, ideias de pacote e posts do blog partem de uma pesquisa no Google com fonte. São 24 tarefas de IA, cada uma com um modelo principal e um de reserva, escolhidos numa tela do super admin e roteados por um gateway LiteLLM. O que o modelo costuma errar fica no código: data, ano e feriado são calculados, e promoção ou número de vagas só entram com o trecho do anúncio que prova.",
         "O WhatsApp é o canal principal. Viagem nova vira anúncio nos grupos das cidades de embarque, com fila, reserva antes do envio e nova tentativa com espera crescente. São dois provedores (Evolution API para enviar, Whapi para administrar os grupos) e um monitor que me avisa quando um deles cai. A equipe da agência conversa com um assistente no WhatsApp que consulta inscritos e parcelas e cria rascunho de viagem por texto, flyer ou áudio; qualquer alteração só acontece depois de um \"sim\" conferido na mensagem original.",
         "Cada agência ganha um site próprio, no subdomínio ou no domínio dela, registrado pela API da Vercel com prova de posse por registro TXT. Por trás da venda há parcelas com Pix copia e cola no padrão do Banco Central (BR Code com CRC16), recibo e contrato em PDF, mapa de assentos por ônibus, lista de espera com vaga reservada por 24 horas e suporte em tempo real por SSE.",
         "A produção roda numa VM com Docker Compose e Caddy, e o deploy pelo GitHub Actions só termina quando o health check responde. Os logs saem do Pino para o Loki e o Grafana, e um vigia me avisa por e-mail e WhatsApp quando uma das 31 rotinas agendadas falha ou atrasa.",
       ],
       en: [
-        "It is a monorepo with two Next.js apps (the travelers' site and the agencies' panel) and a NestJS API with Prisma and PostgreSQL: 97 modules, 638 routes, 113 tables and 4,792 automated tests. Each agency sees only its own data, each team member only the areas of their access profile, and paid features follow the plan, with per-agency exceptions the super admin can grant for a set period.",
+        "There are two Next.js apps in a Turborepo monorepo (the travelers' site and the agencies' panel) and a NestJS API with Prisma and PostgreSQL: 97 modules, 642 routes, 114 tables and 4,792 automated tests. Each agency sees only its own data, each team member only the areas of their access profile, and paid features follow the plan, with per-agency exceptions the super admin can grant for a set period.",
         "AI goes where agencies lose time. They paste the WhatsApp ad or upload the flyer, and the trip comes out filled in. The trip artwork is drawn by AI and checked by a second model that reads the image and compares the text. Itineraries, package ideas and blog posts start from a Google search with sources. There are 24 AI tasks, each with a primary and a fallback model, picked on a super admin screen and routed through a LiteLLM gateway. What models usually get wrong lives in code: dates, years and holidays are calculated, and promotions or seat counts only go in with the quote from the ad that proves them.",
         "WhatsApp is the main channel. A new trip becomes an announcement in the groups of its departure cities, with a queue, a reservation before each send and retries with growing backoff. There are two providers (Evolution API to send, Whapi to manage the groups) and a monitor that alerts me when either goes down. The agency team chats with a WhatsApp assistant that looks up passengers and installments and drafts trips from text, a flyer or a voice note; any change only happens after a \"yes\" checked against the original message.",
         "Each agency gets a website of its own, on a subdomain or its own domain, registered through the Vercel API with ownership proven by a TXT record. Behind the sale there are installments with Pix codes following the Central Bank standard (BR Code with CRC16), receipts and contracts in PDF, seat maps per bus, a waitlist that holds a seat for 24 hours and real-time support over SSE.",
@@ -315,8 +315,8 @@ export const caseStudies: CaseStudy[] = [
       en: "Founder and developer",
     },
     period: {
-      pt: "2023 — atual",
-      en: "2023 — present",
+      pt: "2024 — atual",
+      en: "2024 — present",
     },
     problem: {
       pt: [
@@ -331,12 +331,12 @@ export const caseStudies: CaseStudy[] = [
     solution: {
       pt: [
         "Criei a PiraWebSites: site próprio em Next.js com App Router, desenhado para conversão — formulário curto (nome + WhatsApp) já no hero, que envia e-mail e abre o WhatsApp com mensagem pré-preenchida. Funil WhatsApp-first do primeiro clique ao fechamento.",
-        "SEO local de verdade: 18 landing pages estáticas por cidade (/criacao-de-sites-em-[cidade]) geradas com generateStaticParams, JSON-LD LocalBusiness e FAQPage, sitemap e metadados por página — cada cidade da região com a sua porta de entrada indexável.",
+        "SEO local de verdade: 28 landing pages estáticas por cidade (/criacao-de-sites-em-[cidade]) geradas com generateStaticParams, JSON-LD LocalBusiness e FAQPage, sitemap e metadados por página — cada cidade da região com a sua porta de entrada indexável.",
         "A marca vai além do site: portfólio de clientes integrado, páginas de proposta comercial personalizadas por cliente e um kit de conteúdo para Instagram com posts e stories gerados a partir de templates HTML.",
       ],
       en: [
         "I created PiraWebSites: my own Next.js App Router website designed for conversion — a short form (name + WhatsApp) right in the hero that sends an email and opens WhatsApp with a pre-filled message. A WhatsApp-first funnel from first click to closing.",
-        "Real local SEO: 18 static per-city landing pages (/criacao-de-sites-em-[city]) generated with generateStaticParams, LocalBusiness and FAQPage JSON-LD, sitemap and per-page metadata — every city in the region gets its own indexable entry point.",
+        "Real local SEO: 28 static per-city landing pages (/criacao-de-sites-em-[city]) generated with generateStaticParams, LocalBusiness and FAQPage JSON-LD, sitemap and per-page metadata — every city in the region gets its own indexable entry point.",
         "The brand goes beyond the site: an integrated client portfolio, per-client commercial proposal pages and an Instagram content kit with posts and stories generated from HTML templates.",
       ],
     },
@@ -359,7 +359,7 @@ export const caseStudies: CaseStudy[] = [
         },
       },
       {
-        value: { pt: "18 cidades", en: "18 cities" },
+        value: { pt: "28 cidades", en: "28 cities" },
         label: {
           pt: "landing pages de SEO local indexáveis",
           en: "indexable local-SEO landing pages",
@@ -415,12 +415,12 @@ export const caseStudies: CaseStudy[] = [
       pt: [
         "Loja virtual construída em Next.js 16 com App Router e Tailwind v4, focada em performance, SEO e uma experiência de compra fluida no celular — onde está a maioria das clientes. Checkout fecha direto no WhatsApp, com carrinho persistido no servidor.",
         "Painel administrativo sob medida com Auth.js v5 (login Google + credenciais, com revalidação da sessão contra o banco a cada request) e PostgreSQL no Neon via Prisma 7: produtos, estoque por tamanho, pedidos, cupons, banners e blog gerenciados pela própria lojista. Frete e rastreio integrados à API dos Correios, uploads server-only no Firebase Storage e rate limiting com Upstash Redis.",
-        "Monitoramento e qualidade de gente grande: Sentry nos três runtimes do Next (client, server e edge) com scrubbing de PII para LGPD, GA4 com Consent Mode v2 e Meta Pixel controlado pelo painel — tudo condicionado ao aceite de cookies. Mais de 30 arquivos de testes com Vitest e hooks de pre-commit/pre-push protegem cada entrega.",
+        "Monitoramento e qualidade de gente grande: Sentry nos três runtimes do Next (client, server e edge) com scrubbing de PII para LGPD, GA4 com Consent Mode v2 e Meta Pixel controlado pelo painel — tudo condicionado ao aceite de cookies. Mais de 40 arquivos de testes com Vitest e hooks de pre-commit/pre-push protegem cada entrega.",
       ],
       en: [
         "Online store built with Next.js 16 App Router and Tailwind v4, focused on performance, SEO and a smooth mobile shopping experience — where most customers are. Checkout closes directly on WhatsApp, with a server-persisted cart.",
         "Tailor-made admin panel with Auth.js v5 (Google + credentials login, session revalidated against the database on every request) and PostgreSQL on Neon via Prisma 7: products, per-size inventory, orders, coupons, banners and blog managed by the store owner herself. Shipping quotes and tracking integrated with the Correios API, server-only uploads to Firebase Storage and rate limiting with Upstash Redis.",
-        "Serious monitoring and quality: Sentry across all three Next runtimes (client, server and edge) with PII scrubbing for LGPD compliance, GA4 with Consent Mode v2 and an admin-controlled Meta Pixel — all gated behind cookie consent. 30+ Vitest test files and pre-commit/pre-push hooks protect every delivery.",
+        "Serious monitoring and quality: Sentry across all three Next runtimes (client, server and edge) with PII scrubbing for LGPD compliance, GA4 with Consent Mode v2 and an admin-controlled Meta Pixel — all gated behind cookie consent. 40+ Vitest test files and pre-commit/pre-push hooks protect every delivery.",
       ],
     },
     stack: [
@@ -434,7 +434,7 @@ export const caseStudies: CaseStudy[] = [
       },
       {
         label: { pt: "Observabilidade & Qualidade", en: "Observability & Quality" },
-        items: ["Sentry (client/server/edge)", "GA4 Consent Mode v2", "Vitest (30+)", "Husky"],
+        items: ["Sentry (client/server/edge)", "GA4 Consent Mode v2", "Vitest (40+)", "Husky"],
       },
     ],
     results: [
@@ -453,7 +453,7 @@ export const caseStudies: CaseStudy[] = [
         },
       },
       {
-        value: { pt: "30+ testes", en: "30+ tests" },
+        value: { pt: "40+ testes", en: "40+ tests" },
         label: {
           pt: "Vitest cobrindo a lógica de negócio",
           en: "Vitest covering the business logic",

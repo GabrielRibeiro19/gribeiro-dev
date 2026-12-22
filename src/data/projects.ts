@@ -51,8 +51,8 @@ export const projects: Project[] = [
     name: "PiraWebSites",
     kind: "saas",
     tagline: {
-      pt: "Minha marca de criação de sites: funil de leads WhatsApp-first e SEO local para 18 cidades.",
-      en: "My website-building brand: WhatsApp-first lead funnel and local SEO for 18 cities.",
+      pt: "Minha marca de criação de sites: funil de leads WhatsApp-first e SEO local para 28 cidades.",
+      en: "My website-building brand: WhatsApp-first lead funnel and local SEO for 28 cities.",
     },
     url: "https://pirawebsites.com.br",
     image: "/projects/pirawebsites.webp",
