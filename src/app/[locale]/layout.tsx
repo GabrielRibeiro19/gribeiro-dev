@@ -33,6 +33,10 @@ const geistMono = Geist_Mono({
   preload: false,
 });
 
+// Paths with a dot skip the proxy and land here as a locale ("/foo.txt").
+// Without this they answered 500 instead of 404.
+export const dynamicParams = false;
+
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
 }
