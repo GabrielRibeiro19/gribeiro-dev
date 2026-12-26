@@ -2,160 +2,77 @@
 <html lang="en">
 <head>
 <meta charset="utf-8" />
-<title>Gabriel Ribeiro — Resume</title>
+<title>Gabriel Ribeiro - Mid-level Full Stack Developer</title>
 <style>
-  @page { size: A4; margin: 10mm 13mm; }
+  /* One column, no letter-spacing (it splits words when an ATS extracts the text), nothing below 10pt. */
+  @page { size: A4; margin: 13mm 14mm; }
   * { margin: 0; padding: 0; box-sizing: border-box; }
-  :root {
-    --accent: #0e7490;
-    --ink: #1a2430;
-    --muted: #5b6b7a;
-    --line: #d8e0e6;
-  }
-  body {
-    font-family: "Segoe UI", Inter, Arial, sans-serif;
-    color: var(--ink);
-    font-size: 9.1pt;
-    line-height: 1.36;
-  }
-  header { margin-bottom: 8px; }
-  h1 { font-size: 20pt; letter-spacing: -0.5px; }
-  .role { font-size: 11.5pt; color: var(--accent); font-weight: 600; margin-top: 1px; }
-  .contacts { margin-top: 6px; color: var(--muted); font-size: 8.6pt; }
-  .contacts span { white-space: nowrap; }
-  .contacts span + span::before { content: "  ·  "; color: var(--line); }
-  h2 {
-    font-size: 9.5pt; text-transform: uppercase; letter-spacing: 1.6px;
-    color: var(--accent); border-bottom: 1px solid var(--line);
-    padding-bottom: 2px; margin: 8px 0 5px;
-  }
-  .summary { color: var(--ink); }
-  .job { margin-bottom: 6px; break-inside: avoid; }
-  .job-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
-  .job-title { font-weight: 700; font-size: 10.3pt; }
-  .job-company { color: var(--accent); font-weight: 600; }
-  .job-period { color: var(--muted); font-size: 8.6pt; white-space: nowrap; }
-  .job-summary { color: var(--muted); margin: 1px 0 3px; }
-  ul { padding-left: 14px; }
-  li { margin-bottom: 1px; }
-  .skills-row { margin-bottom: 3px; }
-  .skills-row b { display: inline-block; min-width: 140px; }
-  .edu { display: flex; justify-content: space-between; gap: 12px; margin-bottom: 4px; }
-  .two-col { display: flex; gap: 24px; }
-  .two-col > div { flex: 1; }
-  .fine { color: var(--muted); }
-  a { color: var(--accent); text-decoration: none; }
+  body { font-family: "Segoe UI", Arial, sans-serif; color: #1a2430; font-size: 10pt; line-height: 1.27; }
+  a { color: #0e7490; text-decoration: none; }
+  h1 { font-size: 19pt; line-height: 1.1; }
+  .cargo { font-size: 11.5pt; font-weight: 600; color: #0e7490; }
+  .contato { margin-top: 2px; color: #44525f; }
+  h2 { font-size: 11pt; color: #0e7490; border-bottom: 1px solid #d8e0e6; margin: 7px 0 3px; }
+  h3 { font-size: 10.3pt; margin-top: 4px; break-after: avoid; }
+  h3 span { font-weight: 400; color: #44525f; }
+  ul { padding-left: 18px; }
 </style>
 </head>
 <body>
-  <header>
-    <h1>Gabriel Ribeiro</h1>
-    <p class="role">Mid-level Fullstack Developer · React · Next.js · Node.js · TypeScript</p>
-    <p class="contacts">
-      <span>Piracicaba, SP — Brazil</span>
-      <span><a href="https://wa.me/5519998499296">+55 19 99849-9296</a></span>
-      <span><a href="mailto:gabriel.hsribeiro19@gmail.com">gabriel.hsribeiro19@gmail.com</a></span>
-      <span><a href="https://gribeiro.dev">gribeiro.dev</a></span>
-      <span><a href="https://www.linkedin.com/in/gabriel-ribeiro-378028161/">linkedin.com/in/gabriel-ribeiro-378028161</a></span>
-      <span><a href="https://github.com/GabrielRibeiro19">github.com/GabrielRibeiro19</a></span>
-    </p>
-  </header>
+  <h1>Gabriel Ribeiro</h1>
+  <p class="cargo">Mid-level Full Stack Developer | React, Next.js, Node.js, NestJS, TypeScript</p>
+  <p class="contato">Piracicaba, SP, Brazil | +55 19 99849-9296 | <a href="mailto:gabriel.hsribeiro19@gmail.com">gabriel.hsribeiro19@gmail.com</a> | <a href="https://gribeiro.dev">gribeiro.dev</a><br />
+  <a href="https://www.linkedin.com/in/gabriel-ribeiro-378028161/">linkedin.com/in/gabriel-ribeiro-378028161</a> | <a href="https://github.com/GabrielRibeiro19">github.com/GabrielRibeiro19</a></p>
 
   <h2>Summary</h2>
-  <p class="summary">
-    Fullstack developer with 5+ years of experience in technology, specialized in React, Next.js, Node.js and
-    TypeScript. Currently at Zig — a leading live-entertainment technology company in Brazil — through Cubos
-    Tecnologia, building solutions for large events and high-volume operations. End-to-end experience: from
-    Figma prototypes to AWS/Vercel deployments, with testing, CI/CD and observability (Datadog, Grafana).
-    More than a dozen websites and systems shipped to production as a freelancer.
-  </p>
+  <p>Fullstack developer (software engineer) specialized in React, Next.js, Node.js and TypeScript. At Zig I started in payments and now build the tool that plans the operation of large live events. I also created and maintain a SaaS platform with 114 tables and 4,792 automated tests.</p>
 
   <h2>Experience</h2>
+  <h3>Mid-level Full Stack Developer, Cubos Tecnologia (allocated to Zig) <span>| May 2025 - present</span></h3>
+  <ul>
+    <li>Developed features for financial statements, withdrawals and transaction reconciliation, with acquirer and Pix integrations (Node.js, PostgreSQL, Redis and BullMQ).</li>
+    <li>Adapted the product to Brazil's new alphanumeric company tax ID (CNPJ): merged four validators into one and rolled it out gradually across about 12 areas.</li>
+    <li>Migrated the CRM integration to webhooks, with locking for concurrent requests and retries that never duplicate.</li>
+    <li>Build screens in React and TypeScript, review code on GitLab and monitor production in Datadog and Grafana.</li>
+  </ul>
+  <h3>Founder and Developer, PiraWebSites <span>| 2024 - present</span></h3>
+  <ul>
+    <li>Shipped 10+ websites and systems to production, from requirements to deployment, with local SEO for 28 cities.</li>
+  </ul>
+  <h3>Junior Front End Developer, SmartBreeder <span>| Sep 2024 - May 2025</span></h3>
+  <ul>
+    <li>Built React screens and reusable components from Figma and the design system, integrated with APIs.</li>
+  </ul>
+  <h3>Junior Full Stack Developer, TBrWeb <span>| Jul 2022 - Aug 2024</span></h3>
+  <ul>
+    <li>Developed websites and systems with React, Next.js and Node.js and set up servers and domains on AWS.</li>
+  </ul>
+  <h3>Help Desk Technical Support, TBrWeb <span>| Jun 2021 - Jul 2022</span></h3>
+  <ul>
+    <li>Hired full-time within 6 months and promoted to the development team.</li>
+  </ul>
 
-  <div class="job">
-    <div class="job-head">
-      <p class="job-title">Mid-level Fullstack Developer — <span class="job-company">Cubos Tecnologia (allocated to Zig)</span></p>
-      <p class="job-period">May 2025 — present</p>
-    </div>
-    <p class="job-summary">Zig is a leading live-entertainment technology company: large events, arenas and high-volume operations. Worked in the Payments tribe and currently in the Internal Products tribe.</p>
-    <ul>
-      <li>Migrated the product's entire backend to accept Brazil's new alphanumeric CNPJ (company tax ID) — a cross-cutting change to validations, data models and integrations, without interrupting live operations.</li>
-      <li>Built features and interfaces with React and TypeScript, following the design system and Figma prototypes.</li>
-      <li>Developed APIs, integrations and services with Node.js, consuming internal and external APIs.</li>
-      <li>Monitoring and observability with Datadog and Grafana; solid versioning, code review and code quality practices.</li>
-    </ul>
-  </div>
-
-  <div class="job">
-    <div class="job-head">
-      <p class="job-title">Junior Front End Developer — <span class="job-company">SmartBreeder</span></p>
-      <p class="job-period">Sep 2024 — May 2025</p>
-    </div>
-    <ul>
-      <li>Built new screens for the company's system with ReactJS from Figma prototypes, following the product's design system.</li>
-      <li>Reusable components and API integration/consumption.</li>
-    </ul>
-  </div>
-
-  <div class="job">
-    <div class="job-head">
-      <p class="job-title">Junior Full Stack Developer — <span class="job-company">TBrWeb</span></p>
-      <p class="job-period">Jul 2022 — Aug 2024</p>
-    </div>
-    <ul>
-      <li>Modern, responsive websites and systems with React, Next.js, Node.js and Tailwind, with custom layouts per client.</li>
-      <li>API integrations, backend and frontend development.</li>
-      <li>Full deployment: AWS server setup and domain/subdomain configuration.</li>
-    </ul>
-  </div>
-
-  <div class="job">
-    <div class="job-head">
-      <p class="job-title">Help Desk Technical Support (intern → full-time) — <span class="job-company">TBrWeb</span></p>
-      <p class="job-period">Jun 2021 — Jul 2022</p>
-    </div>
-    <ul>
-      <li>Technical support and troubleshooting; hired full-time within 6 months and promoted to the development team.</li>
-    </ul>
-  </div>
-
-  <h2>Selected projects</h2>
-  <div class="job">
-    <ul>
-      <li><b>Pira Turismo</b> — SaaS travel marketplace platform (B2B/B2C) with online booking. NestJS + Next.js 15 + Prisma/PostgreSQL monorepo, with self-hosted observability (Grafana, Loki, Pino), healthchecks and CI/CD deploying to a VPS. Own product, in production. (<a href="https://piraturismo.com.br">piraturismo.com.br</a>)</li>
-      <li><b>Grazy Modas</b> — e-commerce with a custom admin panel (Next.js 16, Prisma 7, Auth.js v5), Sentry across client/server/edge and 40+ Vitest test files.</li>
-      <li><b>Construtor Brandão</b> — business website with embedded Payload CMS (Next.js 16, Tailwind v4, Neon, Firebase Storage).</li>
-      <li><b>PiraWebSites</b> — my website-building brand (<a href="https://pirawebsites.com.br">pirawebsites.com.br</a>): 10+ websites and systems in production, WhatsApp lead funnel and local SEO for 28 cities — full portfolio at <a href="https://gribeiro.dev">gribeiro.dev</a>.</li>
-    </ul>
-  </div>
+  <h2>Projects in production</h2>
+  <ul>
+    <li><b>Pira Turismo</b> (<a href="https://piraturismo.com.br">piraturismo.com.br</a>): SaaS for travel agencies in Next.js and NestJS, with 642 API routes, a WhatsApp AI assistant that looks up data and creates drafts, Docker and CI/CD with GitHub Actions.</li>
+    <li><b>PromoAchei</b> (<a href="https://promoachei.com.br">promoachei.com.br</a>): bot that finds deals in online stores, writes the copy with AI and publishes to WhatsApp from a queue.</li>
+    <li><b>Porto dos Doces</b> (<a href="https://portodosdoces.com.br">portodosdoces.com.br</a>): catalog with 3D products, tested with Playwright, axe (WCAG 2.1 AA) and Lighthouse CI.</li>
+    <li><b>Grazy Modas</b> (<a href="https://grazymodas.com.br">grazymodas.com.br</a>): e-commerce with a custom admin panel, cookie consent (LGPD), Sentry and 40+ test files.</li>
+  </ul>
 
   <h2>Skills</h2>
-  <p class="skills-row"><b>Frontend</b> React, Next.js, TypeScript, JavaScript, TailwindCSS, React Query, Styled Components</p>
-  <p class="skills-row"><b>Backend</b> Node.js, NestJS, REST APIs, Prisma, TypeORM, SQL (PostgreSQL, MySQL, MariaDB)</p>
-  <p class="skills-row"><b>DevOps &amp; Cloud</b> Docker, AWS, Vercel, CI/CD</p>
-  <p class="skills-row"><b>Observability</b> Datadog, Grafana, Loki, Pino, Sentry</p>
-  <p class="skills-row"><b>AI &amp; Productivity</b> Claude Code, Cursor, LLM APIs (Gemini)</p>
-  <p class="skills-row"><b>Quality &amp; Tools</b> Automated testing, Git/GitHub, Figma, Insomnia/Postman</p>
+  <p><b>Front end:</b> HTML, CSS, JavaScript, TypeScript, React, Next.js (SSR and SSG), Tailwind CSS, shadcn/ui, React Query, Zod</p>
+  <p><b>Back end:</b> Node.js, NestJS, Express, REST APIs, Swagger, webhooks, Prisma, TypeORM, Drizzle, BullMQ</p>
+  <p><b>Databases:</b> PostgreSQL, MySQL, MariaDB, Redis</p>
+  <p><b>DevOps:</b> Docker, CI/CD, GitHub Actions, AWS, Vercel, Datadog, Grafana, Loki, Sentry</p>
+  <p><b>AI:</b> Claude API, Gemini API, MCP, agents with tool calling, Claude Code, Cursor</p>
+  <p><b>Quality and web:</b> automated testing, Jest, Vitest, Playwright, Git, Figma, technical SEO, accessibility, Payload CMS</p>
 
-  <div class="two-col">
-    <div>
-      <h2>Education</h2>
-      <div class="edu"><span><b>Computer Engineering</b> — Univesp</span><span class="fine">2022–2027 (in progress)</span></div>
-      <div class="edu"><span><b>B.Sc. in Information Technology</b> — Univesp</span><span class="fine">2022–2025</span></div>
-      <div class="edu"><span><b>Technical Degree in Informatics</b> — IFSP</span><span class="fine">2018–2021</span></div>
-      <h2>Languages</h2>
-      <p>Portuguese (native) · English (basic, improving)</p>
-    </div>
-    <div>
-      <h2>Certifications</h2>
-      <ul>
-        <li>Git and GitHub, zero to advanced</li>
-        <li>Advanced JavaScript</li>
-        <li>Object-Oriented Programming</li>
-        <li>Docker in practice</li>
-        <li>Scalable Microservices Challenge</li>
-      </ul>
-    </div>
-  </div>
+  <h2>Education</h2>
+  <p><b>Computer Engineering</b>, Univesp (2022 - 2027, in progress)</p>
+  <p><b>B.Sc. in Information Technology</b>, Univesp (2022 - 2025)</p>
+  <p><b>Technical Degree in Informatics</b>, IFSP (2018 - 2021)</p>
+  <p><b>Courses:</b> Docker in Practice, Scalable Microservices, Advanced JavaScript, Object-Oriented Programming, Git and GitHub</p>
+  <p><b>Languages:</b> Portuguese (native), English (basic)</p>
 </body>
 </html>

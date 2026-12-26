@@ -38,7 +38,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   };
 }
 
-function buildJsonLd(locale: Locale) {
+function buildJsonLd(locale: Locale, skills: string[]) {
   const person = {
     "@context": "https://schema.org",
     "@type": "Person",
@@ -47,7 +47,9 @@ function buildJsonLd(locale: Locale) {
     url: siteConfig.url,
     image: `${siteConfig.url}${siteConfig.avatar}`,
     jobTitle:
-      locale === "pt" ? "Desenvolvedor Fullstack" : "Fullstack Developer",
+      locale === "pt"
+        ? "Desenvolvedor Full Stack Pleno"
+        : "Mid-level Full Stack Developer",
     worksFor: {
       "@type": "Organization",
       name: "Cubos Tecnologia",
@@ -60,15 +62,7 @@ function buildJsonLd(locale: Locale) {
     },
     email: `mailto:${siteConfig.email}`,
     sameAs: [siteConfig.github, siteConfig.linkedin],
-    knowsAbout: [
-      "React",
-      "Next.js",
-      "Node.js",
-      "TypeScript",
-      "TailwindCSS",
-      "Docker",
-      "AWS",
-    ],
+    knowsAbout: skills,
   };
 
   const website = {
@@ -101,7 +95,10 @@ export default async function HomePage({ params }: Props) {
 
   return (
     <>
-      {buildJsonLd(currentLocale).map((data, index) => (
+      {buildJsonLd(
+        currentLocale,
+        skills.flatMap((group) => group.skills.map((skill) => skill.name)),
+      ).map((data, index) => (
         <JsonLd key={index} data={data} />
       ))}
       <Hero />
