@@ -106,7 +106,7 @@ export const projects: Project[] = [
       pt: "Catálogo de doces de Piracicaba com o produto em 3D, aviso de aberto ou fechado na hora e painel da dona, com a API em NestJS.",
       en: "Dessert shop catalog from Piracicaba with the product in 3D, a live open/closed notice and an owner panel, backed by a NestJS API.",
     },
-    url: "https://portodosdoces.com.br/",
+    offline: true,
     image: "/projects/portodosdoces.webp",
     stack: ["Next.js 16", "NestJS", "Three.js", "Playwright", "Lighthouse CI"],
   },

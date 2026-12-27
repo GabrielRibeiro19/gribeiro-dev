@@ -114,14 +114,9 @@ export async function Projects({ featured, grid }: ProjectsProps) {
         </p>
       </Reveal>
       <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-        {grid.map((project, index) => (
-          <Reveal key={project.id} delay={Math.min((index % 3) * 0.07, 0.2)}>
-            <a
-              href={project.url}
-              target="_blank"
-              rel="noreferrer"
-              className="group flex h-full flex-col overflow-hidden rounded-xl border border-border/70 bg-card/60 transition-all duration-300 hover:-translate-y-1 hover:border-primary/40 hover:bg-card"
-            >
+        {grid.map((project, index) => {
+          const card = (
+            <>
               {project.image && (
                 <div className="relative aspect-3/2 overflow-hidden border-b border-border/60">
                   <Image
@@ -136,7 +131,13 @@ export async function Projects({ featured, grid }: ProjectsProps) {
               <div className="flex flex-1 flex-col p-4">
                 <div className="flex items-center justify-between gap-2">
                   <h3 className="font-heading font-semibold">{project.name}</h3>
-                  <ArrowUpRightIcon className="size-4 shrink-0 text-muted-foreground transition-colors group-hover:text-primary" />
+                  {project.offline ? (
+                    <Badge variant="secondary" className="shrink-0 font-mono text-[11px]">
+                      {t("offline")}
+                    </Badge>
+                  ) : (
+                    <ArrowUpRightIcon className="size-4 shrink-0 text-muted-foreground transition-colors group-hover:text-primary" />
+                  )}
                 </div>
                 <p className="mt-1.5 text-xs text-pretty text-muted-foreground">
                   {project.tagline}
@@ -152,9 +153,27 @@ export async function Projects({ featured, grid }: ProjectsProps) {
                   ))}
                 </div>
               </div>
-            </a>
-          </Reveal>
-        ))}
+            </>
+          );
+          return (
+            <Reveal key={project.id} delay={Math.min((index % 3) * 0.07, 0.2)}>
+              {project.offline ? (
+                <div className="flex h-full flex-col overflow-hidden rounded-xl border border-border/70 bg-card/60">
+                  {card}
+                </div>
+              ) : (
+                <a
+                  href={project.url}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="group flex h-full flex-col overflow-hidden rounded-xl border border-border/70 bg-card/60 transition-all duration-300 hover:-translate-y-1 hover:border-primary/40 hover:bg-card"
+                >
+                  {card}
+                </a>
+              )}
+            </Reveal>
+          );
+        })}
       </div>
 
       <Reveal className="mt-12">

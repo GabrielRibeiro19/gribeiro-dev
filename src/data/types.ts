@@ -31,6 +31,8 @@ export interface Project {
   tagline: Localized;
   url?: string;
   repoUrl?: string;
+  /** Site taken down for now: the grid card shows a notice instead of a link. */
+  offline?: boolean;
   /** Screenshot under /public. Featured (case) cards work without one. */
   image?: string;
   logo?: string;
